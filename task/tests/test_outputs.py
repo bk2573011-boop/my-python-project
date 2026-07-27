@@ -1,11 +1,10 @@
-"""
-Use this file to define pytest tests that verify the outputs of the task.
-
-This file will be copied to /tests/test_outputs.py and run by the /tests/test.sh file
-from the working directory.
-"""
-
+import os
 
 def test_outputs():
-    """Test that the outputs are correct."""
-    pass
+    outputs = [
+        "/app/output/text_files.tar.gz",
+        "/app/output/image_files.tar.gz",
+        "/app/output/data_files.tar.gz"
+    ]
+    for filepath in outputs:
+        assert os.path.exists(filepath), f"Missing expected output: {filepath}"
