@@ -2,8 +2,8 @@ import zipfile
 import tarfile
 import os
 
-zip_path = "/tmp/data/archive.zip"
-out_dir = "/tmp/output"
+zip_path = "/app/data/archive.zip"
+out_dir = "/app/output"
 os.makedirs(out_dir, exist_ok=True)
 extract_dir = "/tmp/extracted"
 
