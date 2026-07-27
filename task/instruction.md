@@ -1,17 +1,11 @@
-<!--
-  This file is the PROMPT handed verbatim to the model that will attempt your task.
-  Replace everything in this comment with your task instruction, then delete the comment.
+You are tasked with processing an archive located at `/app/data/archive.zip`.
 
-  Guidelines:
-  - Write it yourself, as a domain expert. Do NOT generate it with an LLM.
-  - It's a prompt, not a document — no title, no section headers, no excessive Markdown.
-  - Write it the way you'd brief a skilled colleague.
-  - Use absolute paths (e.g. /app/output.txt), never relative paths.
-  - Be explicit about every expected output file and its exact format/schema.
-  - Include everything the agent needs to solve the task — and nothing more (don't
-    hint at or reveal your solution).
-  - Keep it concise (<= 1500 tokens). State the goal and required outputs; skip
-    backstory, roleplay, and filler.
--->
+Perform the following steps:
+1. Extract `/app/data/archive.zip` into a temporary directory.
+2. Group the files by their file extensions (.txt, .jpg, .csv).
+3. Create separate `.tar.gz` archives for each group under `/app/output/`:
+   - `/app/output/text_files.tar.gz` containing all `.txt` files.
+   - `/app/output/image_files.tar.gz` containing all `.jpg` files.
+   - `/app/output/data_files.tar.gz` containing all `.csv` files.
 
-Replace this file with your task instruction.
+Ensure all outputs are placed exactly in `/app/output/`.
